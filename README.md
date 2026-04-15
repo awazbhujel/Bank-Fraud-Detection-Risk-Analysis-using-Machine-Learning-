@@ -8,6 +8,14 @@ The objective is to:
 
 * Identify fraudulent transactions (`isFraud = 1`)
 * Minimize false negatives (missing fraud cases)
+* 👉 Model says Not Fraud (0)
+👉 But actually Fraud (1)
+  problems arises:
+1. Direct financial loss
+2. Security risk
+3. Regulatory/legal issues
+4. Damage to company reputation
+
 * Provide actionable insights to improve fraud prevention systems
 
 ---
